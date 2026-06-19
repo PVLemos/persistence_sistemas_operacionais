@@ -1,0 +1,18 @@
+# Binarios compilados
+*.exe
+*.out
+*.o
+
+# Discos, imagens e metadados gerados pelos demos
+*.img
+*.bin
+raid_meta.bin
+
+# Logs e relatorios locais
+*.log
+resultado-jplag/
+jplag-results/
+
+# Arquivos temporarios do sistema/editor
+Thumbs.db
+.DS_Store
